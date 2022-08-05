@@ -1,1 +1,1 @@
-Welcome to the EazyBuilder wiki!
+# [系统运行示例图](./系统运行示例图)
