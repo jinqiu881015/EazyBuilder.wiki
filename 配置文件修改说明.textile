@@ -1,5 +1,7 @@
-配置文件修改
+平台后端采用springboot架构，application.yml所在目录为：pipeline/jenkins-client/config/application.yml
+
 配置文件经过脱敏，如数据库用户密码等信息，需要用户自行配置
+
 第16~18行，配置数据库
     url: jdbc:mysql://mysql:3306/ci?useUnicode=true&useSSL=false&characterEncoding=utf-8
     username: xxx
